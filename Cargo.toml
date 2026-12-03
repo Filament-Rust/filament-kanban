@@ -1,0 +1,10 @@
+[package]
+name = "filament-kanban"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.99"
+description = "A board of records grouped by a status column. Unofficial Filament Rust plugin."
+repository = "https://github.com/Filament-Rust/filament-kanban"
+
+[dependencies]
